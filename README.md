@@ -24,3 +24,4 @@ Se muestra a un costado en escritorio y abajo en celular.
 
 ## Ver
 Doble clic en `index.html` o Live Server de VS Code.
+
