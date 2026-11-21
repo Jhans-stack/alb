@@ -1,7 +1,6 @@
 # TP-ALGORITMOS — Red Eye
 
-Página web con video de fondo (ojo de anime rojo), sombras de un hombre y una mujer,
-efectos de ambiente y un mensaje final. **La animación dura lo que dura la canción.**
+eye di
 
 ## Estructura
 - `index.html`, `css/style.css`, `js/script.js`, `js/embers.js`, `js/lyrics.js`
